@@ -1,9 +1,7 @@
 # Vehicle Detection
 > Vehicle Detection Using Deep Learning and YOLO Algorithm.
 
-![GitHub forks](https://img.shields.io/github/forks/maryamboneh/vehicle-detection)
-![GitHub Repo stars](https://img.shields.io/github/stars/maryamboneh/vehicle-detection)
-![GitHub closed issues](https://img.shields.io/github/issues-closed/maryamboneh/vehicle-detection)
+
 
 
 *(Train YOLO v5 on a Custom Dataset)*
@@ -14,13 +12,6 @@
   <img src="https://user-images.githubusercontent.com/72157067/156183111-cb0f09bb-cfe1-490f-bccc-335748111107.jpg" width="600" /> 
 </p>
 
-## Installation
-
-```sh
-git clone https://github.com/MaryamBoneh/Vehicle-Detection
-cd Vehicle-Detection
-pip install -r requirements.txt
-```
 
 ## Dataset
 
@@ -33,12 +24,6 @@ Validition : 20%
 Test : 10%
 
 
-## Clone Vehicle-Detection Repository
-```
-git clone https://github.com/MaryamBoneh/Vehicle-Detection
-cd Vehicle-Detection
-pip install -r requirements.txt
-```
 
 ## wandb
 
@@ -75,7 +60,7 @@ https://b2n.ir/vehicleDataset
 
 ## Contributing
 
-1. Fork it (<https://github.com/MaryamBoneh/Vehicle-Detection>)
+1. Fork it (<https://github.com/AbhinavChauhan11/Vehicle-Detection>)
 2. Create your feature branch (`git checkout -b feature/fooBar`)
 3. Commit your changes (`git commit -am 'Add some fooBar'`)
 4. Push to the branch (`git push origin feature/fooBar`)
